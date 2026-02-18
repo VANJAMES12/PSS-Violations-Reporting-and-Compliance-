@@ -1,0 +1,234 @@
+ .main-content { 
+      max-width: 1300px; 
+      margin: 40px auto; 
+      padding: 20px; 
+      background: #f8f9fa; 
+      border-radius: 12px; 
+    }
+    h1 { 
+      text-align: center; 
+      font-family: 'Playfair Display', serif; 
+      color: #333; 
+      margin-bottom: 35px; 
+    }
+    .management-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+    .search-student input {
+      width: 100%;
+      max-width: 420px;
+      padding: 12px 15px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 1em;
+    }
+    .btn-add-student {
+      background: #28a745;
+      color: white;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.2s;
+    }
+    .btn-add-student:hover { background: #218838; transform: translateY(-1px); }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    th {
+      background: #343a40;
+      color: white;
+      padding: 16px;
+      text-align: left;
+    }
+    td {
+      padding: 16px;
+      border-bottom: 1px solid #eee;
+    }
+    tr:hover { background: #f8f9fa; }
+
+    .status-active    { color: #28a745; font-weight: bold; }
+    .status-warning   { color: #e67e22; font-weight: bold; }
+    .status-probation { color: #dc3545; font-weight: bold; }
+
+    .actions button {
+      background: none;
+      border: none;
+      color: #dc3545;
+      cursor: pointer;
+      font-size: 1.1em;
+      margin-left: 10px;
+      transition: color 0.2s;
+    }
+    .actions button:hover { color: #a71d2a; }
+
+    .edit-violation-form {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .edit-violation-input {
+      width: 70px;
+      padding: 8px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+    }
+
+    .success-msg, .error-msg {
+      padding: 14px;
+      border-radius: 8px;
+      margin: 20px 0;
+      text-align: center;
+      font-weight: 500;
+    }
+    .success-msg { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+    .error-msg   { background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+
+    /* Modal */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0; top: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+      justify-content: center;
+      align-items: center;
+    }
+    .modal-content {
+      background: white;
+      padding: 35px;
+      border-radius: 12px;
+      width: 90%;
+      max-width: 520px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.25);
+    }
+    .close {
+      float: right;
+      font-size: 32px;
+      font-weight: bold;
+      cursor: pointer;
+      color: #777;
+    }
+    .close:hover { color: #333; }
+    .form-group {
+      margin-bottom: 22px;
+    }
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: #444;
+    }
+    .form-group input, .form-group select {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1em;
+    }
+    .btn-submit {
+      background: #28a745;
+      color: white;
+      border: none;
+      padding: 14px;
+      width: 100%;
+      border-radius: 8px;
+      font-size: 1.1em;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-submit:hover { background: #218838; }
+
+    @media (max-width: 768px) {
+      .management-header { flex-direction: column; }
+      .search-student input { max-width: 100%; }
+    }
+
+     /* Login Modal Styles */
+    .login-modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0; top: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+      justify-content: center;
+      align-items: center;
+    }
+    .login-modal-content {
+      background: white;
+      padding: 40px;
+      border-radius: 15px;
+      width: 90%;
+      max-width: 420px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      text-align: center;
+      position: relative;
+    }
+    .login-close {
+      position: absolute;
+      top: 15px; right: 20px;
+      font-size: 28px;
+      color: #aaa;
+      cursor: pointer;
+    }
+    .login-close:hover { color: #000; }
+    .login-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8em;
+      margin-bottom: 20px;
+      color: #333;
+    }
+    .login-form .form-group {
+      margin-bottom: 20px;
+      text-align: left;
+    }
+    .login-form label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: #444;
+    }
+    .login-form input {
+      width: 100%;
+      padding: 12px 15px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 1em;
+    }
+    .login-btn {
+      background: #dc3545;
+      color: white;
+      padding: 14px;
+      border: none;
+      border-radius: 8px;
+      width: 100%;
+      font-size: 1.1em;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    .login-btn:hover { background: #c82333; }
+    .login-footer {
+      margin-top: 20px;
+      font-size: 0.9em;
+      color: #666;
+    }
+    .btn-logout {
+      background: #6c757d !important;
+    }
+    .btn-logout:hover {
+      background: #5a6268 !important;
+    }

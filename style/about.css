@@ -1,0 +1,206 @@
+ /* About System Page Styling */
+    .about-container {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 20px;
+      font-family: 'Raleway', sans-serif;
+      color: #333;
+    }
+
+    .about-header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .about-header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.8em;
+      color: #2c3e50;
+      margin-bottom: 15px;
+    }
+
+    .about-header p {
+      font-size: 1.2em;
+      color: #666;
+      max-width: 800px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    .about-sections {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .about-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .about-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    }
+
+    .about-card i {
+      font-size: 3em;
+      color: #3498db;
+      margin-bottom: 20px;
+      display: block;
+    }
+
+    .about-card h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6em;
+      margin-bottom: 15px;
+      color: #2c3e50;
+    }
+
+    .about-card p {
+      line-height: 1.7;
+      color: #555;
+    }
+
+    .features-list {
+      margin: 20px 0;
+      padding-left: 20px;
+    }
+
+    .features-list li {
+      margin-bottom: 12px;
+      position: relative;
+      padding-left: 10px;
+    }
+
+    .features-list li::before {
+      content: '\f058';
+      font-family: 'Font Awesome 6 Free';
+      font-weight: 900;
+      color: #27ae60;
+      position: absolute;
+      left: -20px;
+    }
+
+    .mission-vision {
+      background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+      border-radius: 12px;
+      padding: 40px;
+      text-align: center;
+      margin: 50px 0;
+    }
+
+    .mission-vision h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2em;
+      color: #2c3e50;
+      margin-bottom: 30px;
+    }
+
+    .mv-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+      gap: 40px;
+      text-align: left;
+    }
+
+    .mv-item h3 {
+      font-size: 1.5em;
+      color: #3498db;
+      margin-bottom: 15px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .about-header h1 {
+        font-size: 2.2em;
+      }
+      
+      .mission-vision h2 {
+        font-size: 1.8em;
+      }
+      
+      .mv-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Login Modal Styles */
+    .login-modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0; top: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+      justify-content: center;
+      align-items: center;
+    }
+    .login-modal-content {
+      background: white;
+      padding: 40px;
+      border-radius: 15px;
+      width: 90%;
+      max-width: 420px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      text-align: center;
+      position: relative;
+    }
+    .login-close {
+      position: absolute;
+      top: 15px; right: 20px;
+      font-size: 28px;
+      color: #aaa;
+      cursor: pointer;
+    }
+    .login-close:hover { color: #000; }
+    .login-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8em;
+      margin-bottom: 20px;
+      color: #333;
+    }
+    .login-form .form-group {
+      margin-bottom: 20px;
+      text-align: left;
+    }
+    .login-form label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: #444;
+    }
+    .login-form input {
+      width: 100%;
+      padding: 12px 15px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 1em;
+    }
+    .login-btn {
+      background: #dc3545;
+      color: white;
+      padding: 14px;
+      border: none;
+      border-radius: 8px;
+      width: 100%;
+      font-size: 1.1em;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    .login-btn:hover { background: #c82333; }
+    .login-footer {
+      margin-top: 20px;
+      font-size: 0.9em;
+      color: #666;
+    }
+    .btn-logout {
+      background: #6c757d !important;
+    }
+    .btn-logout:hover {
+      background: #5a6268 !important;
+    }
